@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these verified IEEE-754 FP32 transcendental Boolean circuits, please cite this repository."
+title: "IEEE-754 Binary32 (FP32) Transcendental Zero-NOT Boolean Circuits (exp2, exp, log2, ln)"
+authors:
+  - name: "VerifyHash"
+license: MIT
+repository-code: "https://github.com/verifyhash/ieee754-fp32-transcendental-boolean-circuits"

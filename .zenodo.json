@@ -1,0 +1,27 @@
+{
+  "title": "IEEE-754 Binary32 (FP32) Transcendental Zero-NOT Boolean Circuits (exp2, exp, log2, ln \u2014 Strict Dominance vs ABY, Exhaustively Proven <= 1 ULP on All 2^32 Inputs)",
+  "upload_type": "software",
+  "description": "Eight verified zero-NOT {AND, XOR, XNOR} Boolean circuits for IEEE-754 binary32 (FP32) exp2, exp, log2, and ln (min_and and min_ad Pareto profiles), strictly dominating encryptogroup/ABY (Demmler et al., ACM CCS 2015) on AND count (2.06x-4.52x fewer), AND-depth (1.79x-2.21x shallower), total gates, gate depth, and accuracy. Every circuit is exhaustively proven <= 1 ULP across all 2^32 = 4,294,967,296 float32 inputs (34,359,738,368 total circuit evaluations) via the bundled C/OpenMP verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP32",
+    "transcendental functions",
+    "exp",
+    "exp2",
+    "log2",
+    "ln",
+    "Boolean circuits",
+    "secure multi-party computation",
+    "privacy-preserving machine learning",
+    "garbled circuits",
+    "AND-depth",
+    "exhaustive verification"
+  ]
+}
